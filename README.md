@@ -34,7 +34,7 @@ Applied ML/AI engineer in Los Angeles building end-to-end systems from raw data 
 
 ### 🚀 Selected Projects
 
-* **[PII Redaction API](https://github.com/ben-gid/pii_redaction)** — Fine-tuned three DeBERTa-v3 models (base/small/xsmall) on 27 PII entity types, achieving up to **0.9557 macro F1**. Deployed as a FastAPI service on **AWS ECS Fargate** with a custom domain, Cloudflare TLS, and a full GitHub Actions CI/CD pipeline (lint → type-check → test → build → deploy) triggered on every push. [Live demo](https://pii-redaction.bengid.dev/demo) · Models on [HuggingFace Hub](https://huggingface.co/bengid).
+* **[PII Redaction API](https://github.com/ben-gid/pii_redaction)** — Fine-tuned three DeBERTa-v3 models (base/small/xsmall) on 27 PII entity types, achieving up to **0.9564 micro F1** on the held-out test set. The small model (0.9497) is deployed as a FastAPI service on **Google Cloud Run** with a custom domain, Cloudflare TLS, and a full GitHub Actions CI/CD pipeline (lint → type-check → test → build → deploy) triggered on every push. [Live demo](https://pii-redaction.bengid.dev/demo) · Models on [HuggingFace Hub](https://huggingface.co/bengid).
 
 * **[Gravitational Lens Finding — ML4SCI DeepLense GSoC 2026](https://github.com/ben-gid/deeplense_tests)** — Achieved **0.9887 AUROC** on binary gravitational lens finding (16.6:1 class imbalance) with ConvNeXt-Tiny — within 0.006 of a purpose-built equivariant neural network (Parul et al., NeurIPS ML4PS 2024). Achieved **0.98 macro AUROC** on 3-class lensing substructure classification via two-phase EfficientNet-B0 fine-tuning with discriminative learning rates. Addressed severe class imbalance through WeightedRandomSampler and calibrated BCEWithLogitsLoss pos-weighting.
 
