@@ -50,7 +50,7 @@ Applied ML/AI engineer in Los Angeles building end-to-end systems from raw data 
 
 ### 🤖 Agent-Built Applications
 
-Built by directing **Claude Code**. I set the specs, architecture, invariants, and test requirements, and I reviewed and verified each change. Claude wrote the code.
+Built by directing **Claude Code**. I set the specs and questioned or suggested architecture. Claude Code wrote the implementation, much of it from feature requests.
 
 * **Hybete** *(private)* — Hybrid running and lifting app for iOS and Android (Flutter · FastAPI · Supabase · Claude API · MCP · Google Cloud Run). It handles GPS run tracking, gym logging, and multi-week training plans, with a local-first store and optional Supabase sync isolated per user by row-level security. An AI coach (Claude Sonnet on Cloud Run) uses a read-and-propose tool layer, prompt caching, a per-user monthly spending cap, and RevenueCat subscription gating. The model never writes directly: its proposals land in an inbox where the user accepts or dismisses them. An MCP server secured with OAuth 2.1 lets users connect their own AI assistant. The project has **170+ tests**.
 
