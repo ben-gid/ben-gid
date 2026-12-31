@@ -56,7 +56,7 @@ Built by directing **Claude Code**. I set the specs and questioned or suggested 
 
 * **Invoicer** *(private)* — Multi-tenant B2B invoicing and inventory SaaS for small wholesalers (Django · PostgreSQL · htmx · Alpine.js · WeasyPrint · Playwright). It covers the full buy-and-sell loop: purchase orders, vendor bills, quotes, sales orders with backorders, invoices, credit notes, split payments, and AR/AP aging. Inventory uses FIFO costing on an append-only stock ledger with row locking, and voids and returns replay the original stock movements. I shaped the requirements by recovering a 1990s desktop ERP and six years of a real wholesaler's data (186k documents). The project has **850+ tests**, including Playwright browser tests.
 
-* **[Mise](https://github.com/ben-gid/mise)** — Schema-validated recipe app (Flutter · JSON Schema). It stores LLM-generated recipes as JSON validated against a JSON Schema before parsing. The import prompt embeds the live schema, so model output can't drift from what the validator accepts.
+* **[Mise](https://bengid.dev/mise/)** — Schema-validated recipe app (Flutter · JSON Schema). It stores LLM-generated recipes as JSON validated against a JSON Schema before parsing. The import prompt embeds the live schema, so model output can't drift from what the validator accepts.
 
 * **[Baker's Calculator](https://github.com/ben-gid/Baker-s-Calculator)** — Bread calculator (Flutter · Dart · Riverpod) rewritten around a pure-Dart domain layer. It handles baker's percentages, inverse flour solving for sourdough, scaling, and backward-scheduled bake timelines. Every output of my original hand-built version is kept as a golden regression test.
 
